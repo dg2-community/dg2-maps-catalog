@@ -1,0 +1,14 @@
+# Catalog packages are GitHub Release assets, not git-tracked files.
+catalog-*.zip
+*.zip
+
+# Package internals must not be committed to the repository tree.
+catalog.sqlite
+previews.pack
+manifest.json
+
+# Local operator scratch.
+storage/
+tmp/
+*.log
+*.sha256
